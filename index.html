@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12382d" />
+    <title>Merry & Bright | 聖誕節體驗預約</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Merry & Bright 首頁">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-star">✦</span>
+        </span>
+        <span>MERRY &amp; BRIGHT</span>
+      </a>
+      <nav class="nav-links" aria-label="主要導覽">
+        <a href="#experiences">節慧美體驗</a>
+        <a href="#about">關於我們</a>
+        <a href="#booking">預約須知</a>
+      </nav>
+      <button class="nav-book" type="button" data-scroll-booking>立即預約</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="snow snow-a" aria-hidden="true"></div>
+        <div class="snow snow-b" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">CHRISTMAS 2026</p>
+          <h1>把今年的雪，<br /><em>留在心裡。</em></h1>
+          <p class="hero-text">冬日時光，值得被好好收藏。選一場專屬聖誕體驗，與重要的人一起創造溫暖回憑。</p>
+          <button class="primary-button" type="button" data-scroll-booking>
+            探索節慶體驗
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <div class="hero-art" aria-label="聖誕燈飾與裝飾插圖">
+          <div class="moon"></div>
+          <div class="pine pine-left"><i></i><i></i><i></i></div>
+          <div class="pine pine-right"><i></i><i></i><i></i></div>
+          <div class="gift gift-one"><span></span></div>
+          <div class="gift gift-two"><span></span></div>
+          <div class="ornament ornament-one">✦</div>
+          <div class="ornament ornament-two">✦</div>
+          <div class="wood-sleigh">
+            <div class="sleigh-back"></div>
+            <div class="sleigh-seat"></div>
+            <div class="runner runner-left"></div>
+            <div class="runner runner-right"></div>
+            <div class="ribbon"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking-wrap" id="booking">
+        <form class="booking-bar" id="bookingForm">
+          <label class="booking-field">
+            <span>體驗項目</span>
+            <select id="experienceSelect" name="experience" required>
+              <option value="聖誕午茶派對">聖誕午茶派對</option>
+              <option value="松木聖誕花圈">松木聖誕花圈工作坊</option>
+              <option value="冬日手作禮盒">冬日手作禮盒課程</option>
+            </select>
+          </label>
+          <label class="booking-field">
+            <span>選擇日期</span>
+            <input id="dateInput" name="date" type="date" required />
+          </label>
+          <label class="booking-field">
+            <span>時段</span>
+            <select id="timeSelect" name="time" required>
+              <option value="">請選擇時段</option>
+              <option>10:30</option>
+              <option>13:30</option>
+              <option>15:30</option>
+              <option>18:30</option>
+            </select>
+          </label>
+          <label class="booking-field guest-field">
+            <span>人數</span>
+            <select id="guestSelect" name="guests" required>
+              <option value="1">1 位</option>
+              <option value="2" selected>2 位</option>
+              <option value="3">3 位</option>
+              <option value="4">4 位</option>
+              <option value="5">5 位</option>
+              <option value="6">6 位</option>
+            </select>
+          </label>
+          <button class="check-button" type="submit">查詢空位</button>
+        </form>
+      </section>
+
+      <section class="experiences" id="experiences">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark">SPECIAL MOMENTS</p>
+            <h2>節慧美好時刻</h2>
+          </div>
+          <p>精心挑選的聖誕體驗，讓每一次相聚都有值得珍藏的溫度。</p>
+        </div>
+        <div class="card-grid">
+          <article class="experience-card">
+            <div class="card-art tea-art">
+              <span class="card-tag">POPULAR</span>
+              <div class="tea-cup">☕</div>
+              <div class="plate"></div>
+            </div>
+            <div class="card-body">
+              <p>2.5 小時 · 每人 NT$1,280</p>
+              <h3>聖誕午茶派對</h3>
+              <button type="button" data-experience="聖誕午茶派對">選擇體驗 <span>→</span></button>
+            </div>
+          </article>
+          <article class="experience-card">
+            <div class="card-art wreath-art">
+              <div class="wreath">✦<br />❄</div>
+              <div class="bow">◆</div>
+            </div>
+            <div class="card-body">
+              <p>90 分鐘 · 每人 NT$980</p>
+              <h3>松木聖誕花圈工作坊</h3>
+              <button type="button" data-experience="松木聖誕花圈">選擇體驗 <span>→</span></button>
+            </div>
+          </article>
+          <article class="experience-card">
+            <div class="card-art gift-art">
+              <div class="box-lid"></div>
+              <div class="box"></div>
+              <div class="box-ribbon"></div>
+            </div>
+            <div class="card-body">
+              <p>2 小時 · 每人 NT$1,080</p>
+              <h3>冬日手作禮盒課程</h3>
+              <button type="button" data-experience="冬日手作禮盒">選擇體驗 <span>→</span></button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="story" id="about">
+        <p class="eyebrow dark">OUR CHRISTMAS STORY</p>
+        <h2>慢下來，感受冬日的溫柔。</h2>
+      </section>
+    </main>
+
+    <dialog class="result-dialog" id="resultDialog">
+      <button class="dialog-close" type="button" aria-label="關閉預約確認">×</button>
+      <div class="dialog-icon">✓</div>
+      <p class="dialog-kicker">預約已送出</p>
+      <h2>期待與您相見！</h2>
+      <div class="booking-summary" id="bookingSummary"></div>
+      <button class="dialog-confirm" type="button">完成預約</button>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
